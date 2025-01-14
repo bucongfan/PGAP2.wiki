@@ -1,5 +1,4 @@
-## Installation
-The best way to install full version of PGAP2 package is using conda:
+**The best way to install full version of PGAP2 package is using conda:**
 
 ```bash
 conda create -n pgap2 -c conda-forge -c bioconda -c defaults pgap2
@@ -29,7 +28,7 @@ And then install extra software that only necessary for a specific function by y
 
 <font style="color:rgb(52, 73, 94);">Dependencies</font> of PGAP2 are list below, and PGAP2 will check them whether in environment path or in pgap2/dependencies folder.
 
-### Preprocessing
+# Preprocessing
 + One of clustering software
     - [cd-hit](https://github.com/weizhongli/cdhit)
     - [MMseqs2](https://github.com/soedinglab/MMseqs2)
@@ -37,7 +36,7 @@ And then install extra software that only necessary for a specific function by y
     - [diamond](https://github.com/bbuchfink/diamond)
     - [blast+ ](https://ftp.ncbi.nlm.nih.gov/blast/executables/blast+/LATEST/)
 
-### Main
+# Main
 + One of clustering software
     - [cd-hit](https://github.com/weizhongli/cdhit)
     - [MMseqs2](https://github.com/soedinglab/MMseqs2)
@@ -51,7 +50,7 @@ And then install extra software that only necessary for a specific function by y
 + Using `--reannot` to re-annotate your genome
     - [prodigal](https://github.com/hyattpd/Prodigal)
 
-### Postprocessing
+# Postprocessing
 + One of MSA software
     - [muscle](https://github.com/rcedgar/muscle)
     - [mafft](https://github.com/GSLBiotech/mafft)
@@ -67,7 +66,7 @@ And then install extra software that only necessary for a specific function by y
 
 
 
-### Visulization in  Preprocessing and Postprocessing modules
+# Visulization in  Preprocessing and Postprocessing modules
 PGAP2 will call Rscript in your environment virable. The library should have:
 
 + ggpubr
