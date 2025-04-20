@@ -1,7 +1,5 @@
 The core idea of PGAP2 is to perform a preliminary clustering of orthologous genes based on gene similarity and synteny networks. Subsequently, these clusters are refined using internal features, addressing the limitations of hard thresholds for similarity and synteny in handling highly variable clusters. The overall workflow can be summarized as follows:
 
-![Algorithm of PGAP2 partitioning](https://cdn.nlark.com/yuque/0/2025/png/40750871/1736911484722-dd919839-30c5-4c82-a2dc-36f51fabc84d.png)
-
 PGAP2 maintains two networks and identifies orthologous genes based on the relationships between these networks:
 
 + **Gene Identity Network**: Describes the sequence similarity between genes. Higher similarity increases the likelihood that the genes are orthologs.
